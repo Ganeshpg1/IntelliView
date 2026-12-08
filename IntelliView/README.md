@@ -12,6 +12,8 @@ A runnable research prototype for a **Python & Machine Learning** technical inte
 - Structured report and downloadable JSON
 - Synthetic sample CV and evaluation protocol
 
+<img width="1907" height="901" alt="image" src="https://github.com/user-attachments/assets/2715e235-995b-40a1-b684-9af682f45009" />
+
 ## 1. Requirements
 - Python 3.10–3.12 recommended
 - Ollama installed and running (recommended local mode); internet is only needed to download the model initially
