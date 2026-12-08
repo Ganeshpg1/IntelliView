@@ -2,6 +2,8 @@
 
 A runnable research prototype for a **Python & Machine Learning** technical interview.
 
+<img width="1536" height="1024" alt="IntelliView AI Interview Architecture" src="https://github.com/user-attachments/assets/42f983b2-8973-4166-87b9-8add3dee8bad" />
+
 ## Features
 - PDF/TXT CV upload and text extraction (PyMuPDF)
 - LLM-based CV profile extraction and personalized 3–5 question plan
