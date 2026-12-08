@@ -1,0 +1,31 @@
+SAMPLE CV — SYNTHETIC CANDIDATE
+Name: Alex Morgan
+Target role: Junior Python and Machine Learning Engineer
+
+SUMMARY
+Recent postgraduate in Computer Applications with practical experience building Python
+applications and experimenting with machine learning models.
+
+TECHNICAL SKILLS
+Programming: Python, SQL
+Libraries: NumPy, Pandas, scikit-learn, PyTorch
+Concepts: supervised learning, classification, train/test split, cross-validation,
+precision, recall, F1-score, convolutional neural networks
+
+PROJECT
+Medical Image Classification Prototype
+- Built a prototype to classify medical images using a convolutional neural network.
+- Used Python, PyTorch and image preprocessing.
+- Compared model performance using accuracy, precision, recall and F1-score.
+- Observed that class imbalance affected recall for a minority class.
+- Used data augmentation to improve training-set diversity.
+
+OTHER PROJECT
+Retail Sales Analysis
+- Cleaned transaction data with Pandas.
+- Explored category-wise sales and discount patterns.
+- Trained a baseline regression model to estimate transaction revenue.
+- Evaluated predictions using MAE, RMSE and R-squared.
+
+EDUCATION
+Master of Computer Applications — Synthetic University

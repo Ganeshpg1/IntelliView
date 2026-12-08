@@ -1,0 +1,6 @@
+streamlit>=1.40
+openai>=1.50
+python-dotenv>=1.0
+PyMuPDF>=1.24
+faster-whisper>=1.0
+av>=11,<19  # PyAV 19 removed metadata_errors used by faster-whisper 1.2.1

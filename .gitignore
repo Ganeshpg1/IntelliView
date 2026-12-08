@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Generated files
+*.log
+*.tmp
+.DS_Store
+
+# Interview recordings and generated reports
+recordings/
+audio/
+outputs/
+sessions/
+reports/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+
